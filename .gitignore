@@ -1,0 +1,75 @@
+# ───── Archivos de Python ─────
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ───── Entornos virtuales ─────
+venv/
+.venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# ───── Variables de entorno y archivos sensibles ─────
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.crt
+*.cer
+*.pfx
+*.p12
+*.enc
+*.secret
+secrets.*
+credentials.*
+config.yaml
+config.json
+
+# ───── Archivos de logging y temporales ─────
+*.log
+*.tmp
+*.bak
+*.swp
+
+# ───── IDEs y herramientas de desarrollo ─────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ───── Herramientas de testing / coverage ─────
+.coverage
+coverage.xml
+*.cover
+*.py,cover
+.pytest_cache/
+.tox/
+nosetests.xml
+.cache
+
+# ───── Distribución del proyecto ─────
+build/
+dist/
+*.egg-info/
+
+# ───── Jupyter / Notebooks ─────
+.ipynb_checkpoints/
+
+# ───── Archivos exportados ─────
+*.pdf
+*.csv
+*.xlsx
+*.out
+
+# ───── Bases de datos temporales ─────
+*.sqlite3
+*.db
+
+# ───── Archivos del sistema ─────
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
